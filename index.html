@@ -18,6 +18,7 @@
 <meta name="twitter:title" content="مصنع عبد الوهاب المحيميد لإنتاج الاسفنج">
 <meta name="twitter:description" content="اسفنج ومراتب طبية بجودة سعودية — حفر الباطن، المنطقة الصناعية، حي فليج.">
 <meta name="twitter:image" content="https://newsameralaa-lgtm.github.io/foamfactory/img/hero.jpg">
+<link rel="icon" type="image/png" href="img/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
@@ -45,7 +46,7 @@ section{padding:72px 0}
 header{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 .header-in{display:flex;align-items:center;gap:20px;height:74px}
 .logo{display:flex;align-items:center;gap:12px;flex-shrink:1;min-width:0}
-.logo-mark{width:46px;height:46px;flex-shrink:0}
+.logo-mark{width:52px;height:auto;flex-shrink:0;display:block}
 .logo-text{line-height:1.25;min-width:0}
 .logo-text b{display:block;font-size:19px;font-weight:900;color:var(--blue-dark);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .logo-text span{font-size:11.5px;color:var(--muted);font-weight:700;letter-spacing:.4px}
@@ -163,6 +164,7 @@ footer{background:#061E36;color:#B9CBDC;padding:44px 0 26px}
 .footer-in h4{color:#fff;font-size:18px;font-weight:800;margin-bottom:10px}
 .footer-in p,.footer-in a{font-size:14.5px;color:#B9CBDC}
 .footer-in a:hover{color:#FFB25E}
+.footer-logo{background:#fff;border-radius:14px;padding:12px 16px;max-width:300px;width:100%;height:auto;display:block;margin-bottom:12px}
 .copy{border-top:1px solid rgba(255,255,255,.14);margin-top:32px;padding-top:20px;text-align:center;font-size:14px;color:#8AA3B8}
 
 /* WhatsApp float */
@@ -185,7 +187,7 @@ footer{background:#061E36;color:#B9CBDC;padding:44px 0 26px}
   .container{padding:0 14px}
   .header-in{gap:10px;height:64px}
   .logo{ gap:8px}
-  .logo-mark{width:38px;height:38px}
+  .logo-mark{width:38px}
   .logo-text b{font-size:15px}
   .logo-text span{display:none}
   .lang-btn{font-size:13px;padding:6px 10px}
@@ -201,16 +203,11 @@ footer{background:#061E36;color:#B9CBDC;padding:44px 0 26px}
 
 <header>
   <div class="container header-in">
-    <a class="logo" href="#top" aria-label="Al Muhaimid Foam Factory">
-      <svg class="logo-mark" viewBox="0 0 48 48" aria-hidden="true">
-        <rect x="2" y="26" width="44" height="12" rx="3" fill="#0B4F8A"/>
-        <rect x="2" y="15" width="44" height="9" rx="3" fill="#1468AD"/>
-        <rect x="2" y="5" width="44" height="8" rx="3" fill="#F58220"/>
-        <circle cx="38" cy="9" r="2.2" fill="#fff"/>
-      </svg>
+    <a class="logo" href="#top" aria-label="Abdulwahab Al-Muhaimid Foam Factory">
+      <img class="logo-mark" src="img/logo-mark.png" alt="شعار مصنع عبد الوهاب المحيميد">
       <span class="logo-text">
-        <b data-i18n="brand">مصنع المحيميد للاسفنج</b>
-        <span>AL-MUHAIMID FOAM FACTORY</span>
+        <b data-i18n="brand">مصنع عبد الوهاب المحيميد</b>
+        <span>ABDULWAHAB AL-MUHAIMEED — SPONGE FACTORY</span>
       </span>
     </a>
     <button class="menu-btn" id="menuBtn" aria-label="القائمة">☰</button>
@@ -436,7 +433,8 @@ footer{background:#061E36;color:#B9CBDC;padding:44px 0 26px}
   <div class="container">
     <div class="footer-in">
       <div>
-        <h4 data-i18n="brand">مصنع المحيميد للاسفنج</h4>
+        <img class="footer-logo" src="img/logo.png" alt="مصنع عبد الوهاب المحيميد لإنتاج الاسفنج">
+        <h4 data-i18n="brand">مصنع عبد الوهاب المحيميد</h4>
         <p data-i18n="foot_d">مصنع سعودي لإنتاج الاسفنج والمراتب في حفر الباطن منذ 22 عامًا.</p>
       </div>
       <div>
@@ -485,7 +483,7 @@ const ICONS = {
 };
 const I18N = {
 ar:{
-  brand:"مصنع المحيميد للاسفنج", nav_home:"الرئيسية", nav_about:"عن المصنع", nav_products:"منتجاتنا", nav_why:"لماذا نحن", nav_contact:"تواصل معنا",
+  brand:"مصنع عبد الوهاب المحيميد", nav_home:"الرئيسية", nav_about:"عن المصنع", nav_products:"منتجاتنا", nav_why:"لماذا نحن", nav_contact:"تواصل معنا",
   header_cta:"💬 واتساب المبيعات", hero_badge:"🏭 صناعة سعودية — حفر الباطن",
   hero_title:'اسفنج ومراتب بجودة تدوم، <em>من المصنع إليك مباشرة</em>',
   hero_sub:"نصنّع جميع أنواع الاسفنج الصناعي والمراتب الطبية في حفر الباطن منذ 22 عامًا — للفنادق ومصانع الأثاث والمستشفيات، وللأفراد أيضًا.",
@@ -528,11 +526,11 @@ ar:{
   foot_links:"روابط سريعة", foot_contact:"تواصل",
   copy:"© 2026 مصنع عبد الوهاب المحيميد لإنتاج الاسفنج — جميع الحقوق محفوظة.",
   wa_label:"تواصل مع المبيعات", ask:"اسأل عنه واتساب ←",
-  wa_msg:"مرحبًا، أريد الاستفسار عن منتجات مصنع المحيميد للاسفنج.",
+  wa_msg:"مرحبًا، أريد الاستفسار عن منتجات مصنع عبد الوهاب المحيميد لإنتاج الاسفنج.",
   wa_msg_p:"مرحبًا، أريد الاستفسار عن: "
 },
 en:{
-  brand:"Al-Muhaimid Foam Factory", nav_home:"Home", nav_about:"About", nav_products:"Products", nav_why:"Why Us", nav_contact:"Contact",
+  brand:"Abdulwahab Al-Muhaimid Foam Factory", nav_home:"Home", nav_about:"About", nav_products:"Products", nav_why:"Why Us", nav_contact:"Contact",
   header_cta:"💬 Sales WhatsApp", hero_badge:"🏭 Made in Saudi Arabia — Hafar Al-Batin",
   hero_title:'Foam & mattresses built to last, <em>straight from the factory</em>',
   hero_sub:"We manufacture all kinds of industrial foam and medical mattresses in Hafar Al-Batin for 22 years — for hotels, furniture factories and hospitals, and for individuals too.",
@@ -575,7 +573,7 @@ en:{
   foot_links:"Quick Links", foot_contact:"Contact",
   copy:"© 2026 Abdulwahab Al-Muhaimid Foam Factory — All rights reserved.",
   wa_label:"Chat with Sales", ask:"Ask on WhatsApp →",
-  wa_msg:"Hello, I would like to ask about Al-Muhaimid Foam Factory products.",
+  wa_msg:"Hello, I would like to ask about Abdulwahab Al-Muhaimid Foam Factory products.",
   wa_msg_p:"Hello, I would like to ask about: "
 }};
 let LANG = "ar";
