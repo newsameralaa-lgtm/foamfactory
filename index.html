@@ -29,8 +29,8 @@
   --radius:16px; --shadow:0 10px 30px rgba(7,52,94,.10);
 }
 *{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{font-family:'Cairo','Segoe UI',Tahoma,sans-serif;color:var(--ink);background:var(--bg);line-height:1.7}
+html{scroll-behavior:smooth;overflow-x:hidden}
+body{font-family:'Cairo','Segoe UI',Tahoma,sans-serif;color:var(--ink);background:var(--bg);line-height:1.7;overflow-x:hidden}
 img{max-width:100%;display:block}
 a{text-decoration:none;color:inherit}
 .container{max-width:1180px;margin:0 auto;padding:0 20px}
@@ -44,10 +44,10 @@ section{padding:72px 0}
 /* Header */
 header{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 .header-in{display:flex;align-items:center;gap:20px;height:74px}
-.logo{display:flex;align-items:center;gap:12px;flex-shrink:0}
+.logo{display:flex;align-items:center;gap:12px;flex-shrink:1;min-width:0}
 .logo-mark{width:46px;height:46px;flex-shrink:0}
-.logo-text{line-height:1.25}
-.logo-text b{display:block;font-size:19px;font-weight:900;color:var(--blue-dark)}
+.logo-text{line-height:1.25;min-width:0}
+.logo-text b{display:block;font-size:19px;font-weight:900;color:var(--blue-dark);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .logo-text span{font-size:11.5px;color:var(--muted);font-weight:700;letter-spacing:.4px}
 nav{margin-inline-start:auto;display:flex;gap:26px}
 nav a{font-weight:700;font-size:15.5px;color:var(--ink)}
@@ -148,11 +148,11 @@ nav a:hover{color:var(--orange)}
 .contact-card{background:var(--soft);border:1px solid var(--line);border-radius:var(--radius);padding:26px 20px;text-align:center}
 .contact-card .ic{font-size:32px;margin-bottom:10px}
 .contact-card h4{font-size:17px;font-weight:800;color:var(--blue-dark);margin-bottom:6px}
-.contact-card p{color:var(--muted);font-size:15px;direction:ltr}
+.contact-card p{color:var(--muted);font-size:15px;direction:ltr;overflow-wrap:anywhere}
 .contact-card p.ar{direction:rtl}
 .contact-card a{color:var(--blue);font-weight:700}
 .contact-card a:hover{color:var(--orange)}
-.official{text-align:center;margin-top:26px;font-weight:800;color:var(--blue-dark);background:var(--blue-light);border:1px solid var(--line);border-radius:12px;padding:14px 18px}
+.official{text-align:center;margin-top:26px;font-weight:800;color:var(--blue-dark);background:var(--blue-light);border:1px solid var(--line);border-radius:12px;padding:14px 18px;overflow-wrap:break-word}
 .map-link{display:block;text-align:center;margin-top:26px}
 .map-link a{display:inline-flex;align-items:center;gap:8px;background:var(--blue);color:#fff;font-weight:800;padding:12px 26px;border-radius:999px}
 .map-link a:hover{background:var(--blue-mid)}
@@ -182,10 +182,18 @@ footer{background:#061E36;color:#B9CBDC;padding:44px 0 26px}
 }
 @media(max-width:560px){
   section{padding:52px 0}
+  .container{padding:0 14px}
+  .header-in{gap:10px;height:64px}
+  .logo{ gap:8px}
+  .logo-mark{width:38px;height:38px}
+  .logo-text b{font-size:15px}
+  .logo-text span{display:none}
+  .lang-btn{font-size:13px;padding:6px 10px}
   .cats,.prod-grid,.why-grid,.sectors-grid,.contact-grid{grid-template-columns:1fr}
   .stats{grid-template-columns:1fr 1fr}
   .wa-label{display:none}
-  .logo-text b{font-size:16px}
+  .wa-float{width:56px;height:56px;bottom:16px;inset-inline-end:16px}
+  .wa-float svg{width:30px;height:30px}
 }
 </style>
 </head>
