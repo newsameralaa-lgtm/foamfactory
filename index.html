@@ -218,6 +218,7 @@ footer{background:#061E36;color:#B9CBDC;padding:44px 0 26px}
     </a>
     <button class="menu-btn" id="menuBtn" aria-label="القائمة">☰</button>
     <nav id="mainNav">
+      <a href="#branches" data-i18n="nav_branches">أرقام الفروع</a>
       <a href="#top" data-i18n="nav_home">الرئيسية</a>
       <a href="#about" data-i18n="nav_about">عن المصنع</a>
       <a href="#products" data-i18n="nav_products">منتجاتنا</a>
@@ -435,7 +436,7 @@ footer{background:#061E36;color:#B9CBDC;padding:44px 0 26px}
       </div>
     </div>
 
-    <div class="branch-head"><h3 data-i18n="br_title">تواصل مع فروعنا</h3></div>
+    <div class="branch-head" id="branches"><h3 data-i18n="br_title">تواصل مع فروعنا</h3></div>
     <div class="branch-grid">
       <div class="contact-card">
         <div class="ic">🏭</div>
@@ -523,7 +524,7 @@ const ICONS = {
 };
 const I18N = {
 ar:{
-  brand:"مصنع عبد الوهاب المحيميد", nav_home:"الرئيسية", nav_about:"عن المصنع", nav_products:"منتجاتنا", nav_why:"لماذا نحن", nav_contact:"تواصل معنا",
+  brand:"مصنع عبد الوهاب المحيميد", nav_home:"الرئيسية", nav_about:"عن المصنع", nav_products:"منتجاتنا", nav_why:"لماذا نحن", nav_contact:"تواصل معنا", nav_branches:"أرقام الفروع",
   header_cta:"💬 واتساب المبيعات", hero_badge:"🏭 صناعة سعودية — حفر الباطن",
   hero_title:'اسفنج ومراتب بجودة تدوم، <em>من المصنع إليك مباشرة</em>',
   hero_sub:"نصنّع جميع أنواع الاسفنج الصناعي والمراتب الطبية في حفر الباطن منذ 22 عامًا — للفنادق ومصانع الأثاث والمستشفيات، وللأفراد أيضًا.",
@@ -571,7 +572,7 @@ ar:{
   wa_msg_p:"مرحبًا، أريد الاستفسار عن: "
 },
 en:{
-  brand:"Abdulwahab Al-Muhaimid Foam Factory", nav_home:"Home", nav_about:"About", nav_products:"Products", nav_why:"Why Us", nav_contact:"Contact",
+  brand:"Abdulwahab Al-Muhaimid Foam Factory", nav_home:"Home", nav_about:"About", nav_products:"Products", nav_why:"Why Us", nav_contact:"Contact", nav_branches:"Branch Numbers",
   header_cta:"💬 Sales WhatsApp", hero_badge:"🏭 Made in Saudi Arabia — Hafar Al-Batin",
   hero_title:'Foam & mattresses built to last, <em>straight from the factory</em>',
   hero_sub:"We manufacture all kinds of industrial foam and medical mattresses in Hafar Al-Batin for 22 years — for hotels, furniture factories and hospitals, and for individuals too.",
