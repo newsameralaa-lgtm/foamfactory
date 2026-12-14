@@ -153,6 +153,12 @@ nav a:hover{color:var(--orange)}
 .contact-card p.ar{direction:rtl}
 .contact-card a{color:var(--blue);font-weight:700}
 .contact-card a:hover{color:var(--orange)}
+.branch-head{text-align:center;margin:44px 0 20px}
+.branch-head h3{font-size:24px;font-weight:800;color:var(--blue-dark)}
+.branch-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.branch-num{margin:8px 0}
+.branch-num .wa{display:inline-block;margin-inline-start:8px;font-size:13px;background:#25D366;color:#fff;padding:2px 10px;border-radius:999px}
+.branch-num .wa:hover{color:#fff;opacity:.85}
 .official{text-align:center;margin-top:26px;font-weight:800;color:var(--blue-dark);background:var(--blue-light);border:1px solid var(--line);border-radius:12px;padding:14px 18px;overflow-wrap:break-word}
 .map-link{display:block;text-align:center;margin-top:26px}
 .map-link a{display:inline-flex;align-items:center;gap:8px;background:var(--blue);color:#fff;font-weight:800;padding:12px 26px;border-radius:999px}
@@ -180,7 +186,7 @@ footer{background:#061E36;color:#B9CBDC;padding:44px 0 26px}
   .header-cta{display:none}
   .about-grid{grid-template-columns:1fr}
   .cats,.prod-grid{grid-template-columns:1fr 1fr}
-  .why-grid,.sectors-grid,.contact-grid{grid-template-columns:1fr 1fr}
+  .why-grid,.sectors-grid,.contact-grid,.branch-grid{grid-template-columns:1fr 1fr}
 }
 @media(max-width:560px){
   section{padding:52px 0}
@@ -191,7 +197,7 @@ footer{background:#061E36;color:#B9CBDC;padding:44px 0 26px}
   .logo-text b{font-size:15px}
   .logo-text span{display:none}
   .lang-btn{font-size:13px;padding:6px 10px}
-  .cats,.prod-grid,.why-grid,.sectors-grid,.contact-grid{grid-template-columns:1fr}
+  .cats,.prod-grid,.why-grid,.sectors-grid,.contact-grid,.branch-grid{grid-template-columns:1fr}
   .stats{grid-template-columns:1fr 1fr}
   .wa-label{display:none}
   .wa-float{width:56px;height:56px;bottom:16px;inset-inline-end:16px}
@@ -400,7 +406,7 @@ footer{background:#061E36;color:#B9CBDC;padding:44px 0 26px}
       <div class="contact-card">
         <div class="ic">💬</div>
         <h4 data-i18n="c1_t">واتساب المبيعات</h4>
-        <p><a href="https://wa.me/966558588412" target="_blank" rel="noopener" dir="ltr" style="unicode-bidi:isolate">+966 55 858 8412</a></p>
+        <p><a href="https://wa.me/966558588412" target="_blank" rel="noopener" dir="ltr" style="unicode-bidi:isolate">00966 55 858 8412</a></p>
       </div>
       <div class="contact-card">
         <div class="ic">✉️</div>
@@ -428,6 +434,31 @@ footer{background:#061E36;color:#B9CBDC;padding:44px 0 26px}
         <p dir="ltr">013 722 6658</p>
       </div>
     </div>
+
+    <div class="branch-head"><h3 data-i18n="br_title">تواصل مع فروعنا</h3></div>
+    <div class="branch-grid">
+      <div class="contact-card">
+        <div class="ic">🏭</div>
+        <h4 data-i18n="br_main">الفرع الرئيسي — حفر الباطن</h4>
+        <p class="branch-num"><a href="tel:+966558588412" dir="ltr" style="unicode-bidi:isolate">00966 55 858 8412</a><a class="wa" href="https://wa.me/966558588412" target="_blank" rel="noopener" data-i18n="br_wa">واتساب</a></p>
+      </div>
+      <div class="contact-card">
+        <div class="ic">📍</div>
+        <h4 data-i18n="br_arar">فرع عرعر</h4>
+        <p class="branch-num"><a href="tel:+966503339871" dir="ltr" style="unicode-bidi:isolate">00966 50 333 9871</a><a class="wa" href="https://wa.me/966503339871" target="_blank" rel="noopener" data-i18n="br_wa">واتساب</a></p>
+        <p class="branch-num"><a href="tel:+966533320968" dir="ltr" style="unicode-bidi:isolate">00966 53 332 0968</a><a class="wa" href="https://wa.me/966533320968" target="_blank" rel="noopener" data-i18n="br_wa">واتساب</a></p>
+      </div>
+      <div class="contact-card">
+        <div class="ic">📍</div>
+        <h4 data-i18n="br_rafha">فرع رفحاء</h4>
+        <p class="branch-num"><a href="tel:+966560089434" dir="ltr" style="unicode-bidi:isolate">00966 56 008 9434</a><a class="wa" href="https://wa.me/966560089434" target="_blank" rel="noopener" data-i18n="br_wa">واتساب</a></p>
+      </div>
+      <div class="contact-card">
+        <div class="ic">📍</div>
+        <h4 data-i18n="br_sakaka">فرع سكاكا</h4>
+        <p class="branch-num"><a href="tel:+966547960934" dir="ltr" style="unicode-bidi:isolate">00966 54 796 0934</a><a class="wa" href="https://wa.me/966547960934" target="_blank" rel="noopener" data-i18n="br_wa">واتساب</a></p>
+      </div>
+    </div>
     <div class="official" data-i18n="official">السجل التجاري: 2511008776 &nbsp;|&nbsp; الترخيص الصناعي: 887/ص</div>
     <div class="map-link">
       <a href="https://www.google.com/maps/search/?api=1&amp;query=%D8%AD%D9%81%D8%B1+%D8%A7%D9%84%D8%A8%D8%A7%D8%B7%D9%86+%D8%AD%D9%8A+%D9%81%D9%84%D9%8A%D8%AC+%D8%A7%D9%84%D9%85%D9%86%D8%B7%D9%82%D8%A9+%D8%A7%D9%84%D8%B5%D9%86%D8%A7%D8%B9%D9%8A%D8%A9" target="_blank" rel="noopener" data-i18n="map_btn">📍 عرض الموقع على خرائط جوجل</a>
@@ -449,7 +480,7 @@ footer{background:#061E36;color:#B9CBDC;padding:44px 0 26px}
       </div>
       <div>
         <h4 data-i18n="foot_contact">تواصل</h4>
-        <p><a href="https://wa.me/966558588412" target="_blank" rel="noopener" dir="ltr" style="unicode-bidi:isolate">+966 55 858 8412</a><br><a href="mailto:foam@mohfactory.com">foam@mohfactory.com</a></p>
+        <p><a href="https://wa.me/966558588412" target="_blank" rel="noopener" dir="ltr" style="unicode-bidi:isolate">00966 55 858 8412</a><br><a href="mailto:foam@mohfactory.com">foam@mohfactory.com</a></p>
       </div>
     </div>
     <div class="copy" data-i18n="copy">© 2026 مصنع عبد الوهاب المحيميد لإنتاج الاسفنج — جميع الحقوق محفوظة.</div>
@@ -530,7 +561,7 @@ ar:{
   con_kicker:"تواصل معنا", con_title:"يسعدنا خدمتك في أي وقت", con_sub:"زر المصنع أو راسلنا — فريق المبيعات في انتظارك.",
   c1_t:"واتساب المبيعات", c2_t:"البريد الإلكتروني", c3_t:"العنوان", c3_d:"حفر الباطن — حي فليج، المنطقة الصناعية، السعودية<br>ص.ب 304 — الرمز البريدي 31991",
   c4_t:"مواعيد العمل", c4_d:"8 صباحًا – 12 ظهرًا<br>4 عصرًا – 10 مساءً",
-  c5_t:"الهاتف", c6_t:"الفاكس", official:"السجل التجاري: 2511008776 &nbsp;|&nbsp; الترخيص الصناعي: 887/ص",
+  c5_t:"الهاتف", c6_t:"الفاكس", br_title:"تواصل مع فروعنا", br_main:"الفرع الرئيسي — حفر الباطن", br_arar:"فرع عرعر", br_rafha:"فرع رفحاء", br_sakaka:"فرع سكاكا", br_wa:"واتساب", official:"السجل التجاري: 2511008776 &nbsp;|&nbsp; الترخيص الصناعي: 887/ص",
   map_btn:"📍 عرض الموقع على خرائط جوجل",
   foot_d:"مصنع سعودي لإنتاج الاسفنج والمراتب في حفر الباطن منذ 22 عامًا.",
   foot_links:"روابط سريعة", foot_contact:"تواصل",
@@ -578,7 +609,7 @@ en:{
   con_kicker:"Contact Us", con_title:"We are happy to serve you anytime", con_sub:"Visit the factory or message us — our sales team is waiting for you.",
   c1_t:"Sales WhatsApp", c2_t:"Email", c3_t:"Address", c3_d:"Hafar Al-Batin — Falij District, Industrial Area, Saudi Arabia<br>P.O. Box 304 — Postal Code 31991",
   c4_t:"Working Hours", c4_d:"8 AM – 12 PM<br>4 PM – 10 PM",
-  c5_t:"Phone", c6_t:"Fax", official:"Commercial Registration: 2511008776 &nbsp;|&nbsp; Industrial License: 887/S",
+  c5_t:"Phone", c6_t:"Fax", br_title:"Contact Our Branches", br_main:"Main Branch — Hafar Al-Batin", br_arar:"Arar Branch", br_rafha:"Rafha Branch", br_sakaka:"Sakaka Branch", br_wa:"WhatsApp", official:"Commercial Registration: 2511008776 &nbsp;|&nbsp; Industrial License: 887/S",
   map_btn:"📍 View location on Google Maps",
   foot_d:"A Saudi factory producing foam and mattresses in Hafar Al-Batin for 22 years.",
   foot_links:"Quick Links", foot_contact:"Contact",
